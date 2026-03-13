@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+:root {
+  /* Light (preferred by user) */
+  --bg-color: #f9fafb;
+  --surface-color: #ffffff;
+  --surface-strong: #eef2f6;
+  --border-color: #e4e8ee;
+  --text-color: #0d161d;
+  --muted-color: #4b5563;
+  --axis-color: #000000;
+  --accent-color: #5e90f2;
+  --accent-strong: #6b7a90;
+  --danger-surface: #fff5f5;
+  --danger-border: #f5c2c2;
+  --danger-text: #b43232;
+}
+
+[data-theme="dark"] {
+  --bg-color: #0b1220;
+  --surface-color: #0f172a;
+  --surface-strong: #1c2738;
+  --border-color: #304155;
+  --text-color: #e5e7eb;
+  --muted-color: #bfc8d6;
+  --axis-color: #ffffff;
+  --accent-color: #8fb3ff;
+  --accent-strong: #a7c2ff;
+  --danger-surface: #2f1313;
+  --danger-border: #f87171;
+  --danger-text: #fca5a5;
+}
+
+.card-surface {
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+}

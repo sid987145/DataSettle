@@ -1,0 +1,149 @@
+/* Container to hold filter items */
+
+.react-datepicker__input-container input:focus {
+    outline: none;
+    box-shadow: none;
+  }
+  
+  .filter-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+    justify-content: flex-start;
+  }
+  
+  /* Each filter item */
+  .filter-item {
+    flex: 0 0 calc((100% - (16px * 4)) / 5);
+    max-width: calc((100% - (16px * 4)) / 5);
+    min-width: 180px;
+  
+    text-align: left;
+    background-color: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    margin: 0;
+    padding: 8px 12px;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-shadow:
+      rgba(0, 0, 0, 0.25) 0px 8px 16px -4px,
+      rgba(0, 0, 0, 0.2) 0px 4px 8px -2px;
+    position: relative;
+    height: 100px;
+  }
+  
+  .filter-label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 6px;
+    align-self: flex-start;
+    padding-left: 4px;
+  }
+  
+  .filter-date-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 40px;
+    overflow: hidden;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    transition: border-color 0.2s ease;
+  }
+  
+  .filter-date-group:hover {
+    border-color: #000000;
+  }
+  
+  
+  .filter-item input {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Custom select box */
+  .custom-select-box {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    transition: border-color 0.2s ease;
+  }
+  
+  .custom-select-box:hover {
+    border-color: #000000;
+  }
+  
+  .arrow {
+    margin-left: 10px;
+    font-size: 12px;
+  }
+  
+  .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    border: 1px solid #ccc;
+    background-color: white;
+    z-index: 50;
+    margin-top: 5px;
+    border-radius: 6px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    max-height: 400px;
+    overflow: hidden;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 8px 10px;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    box-sizing: border-box;
+    outline: none;
+  }
+  
+  .options-list {
+    list-style: none;
+    max-height: 400px;
+    overflow-y: auto;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .option-item {
+    padding: 10px;
+    cursor: pointer;
+    text-align: left;
+  }
+  
+  .option-item:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .no-options {
+    padding: 10px;
+    color: #888;
+    text-align: center;
+  }
+  
+  .form-select {
+    margin-top: 16px;
+  }
+  
